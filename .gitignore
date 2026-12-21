@@ -1,0 +1,18 @@
+# Raw third-party datasets (never commit)
+data/
+edge_deploy/test_inputs/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model checkpoints & temporary outputs
+*.pt
+*.pth
+*.ckpt
+*.log
+.DS_Store
+Thumbs.db

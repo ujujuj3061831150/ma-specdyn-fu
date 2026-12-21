@@ -1,0 +1,128 @@
+{
+  "wesad": {
+    "dataset": "wesad",
+    "method": "MA-SpecDyn-FU (r=2, Edge-STRUCT)",
+    "params": 99757,
+    "shared_params": 97578,
+    "folded_floats": 98509,
+    "edge_struct_mask_bytes": 330,
+    "unstruct_mask_bytes": 12198,
+    "edge_struct_comm_mb": 5.5363,
+    "actual_rec_sparse_pct": 25.31,
+    "onnx_file_mb": 0.3923,
+    "onnx_file_kb": 401.73,
+    "max_abs_diff_real": 9.5367431640625e-07,
+    "max_abs_diff_rand": 4.76837158203125e-07,
+    "c99_pc_verify": "Model=WESAD | Arena=110.00 KB (112640 B) | Pred=0 (Expected=0) | MaxAbsDiff=1.431e-006",
+    "laptop_bench": {
+      "pytorch_cpu_4t": {
+        "round_means_ms": [
+          2.7665,
+          2.9036,
+          3.0328
+        ],
+        "mean_ms": 2.901,
+        "std_ms": 0.1088,
+        "p50_ms": 2.8787,
+        "p95_ms": 3.5997
+      },
+      "onnxruntime_cpu_4t": {
+        "round_means_ms": [
+          0.3194,
+          0.3225,
+          0.326
+        ],
+        "mean_ms": 0.3226,
+        "std_ms": 0.0027,
+        "p50_ms": 0.3137,
+        "p95_ms": 0.4411,
+        "ort_peak_rss_mb": 53.87
+      },
+      "ort_peak_rss_mb": 53.87
+    }
+  },
+  "mhealth": {
+    "dataset": "mhealth",
+    "method": "MA-SpecDyn-FU (r=2, Edge-STRUCT)",
+    "params": 100717,
+    "shared_params": 98241,
+    "folded_floats": 99469,
+    "edge_struct_mask_bytes": 332,
+    "unstruct_mask_bytes": 12281,
+    "edge_struct_comm_mb": 3.5684,
+    "actual_rec_sparse_pct": 25.2,
+    "onnx_file_mb": 0.3968,
+    "onnx_file_kb": 406.29,
+    "max_abs_diff_real": 1.430511474609375e-06,
+    "max_abs_diff_rand": 1.1920928955078125e-06,
+    "c99_pc_verify": "Model=MHEALTH | Arena=68.75 KB (70400 B) | Pred=4 (Expected=4) | MaxAbsDiff=1.431e-006",
+    "laptop_bench": {
+      "pytorch_cpu_4t": {
+        "round_means_ms": [
+          2.8366,
+          3.2222,
+          3.2464
+        ],
+        "mean_ms": 3.1017,
+        "std_ms": 0.1877,
+        "p50_ms": 3.0732,
+        "p95_ms": 3.8987
+      },
+      "onnxruntime_cpu_4t": {
+        "round_means_ms": [
+          0.3013,
+          0.2889,
+          0.2999
+        ],
+        "mean_ms": 0.2967,
+        "std_ms": 0.0055,
+        "p50_ms": 0.2858,
+        "p95_ms": 0.3965,
+        "ort_peak_rss_mb": 54.24
+      },
+      "ort_peak_rss_mb": 54.24
+    }
+  },
+  "pamap2": {
+    "dataset": "pamap2",
+    "method": "MA-SpecDyn-FU (r=2, Edge-STRUCT)",
+    "params": 101029,
+    "shared_params": 98553,
+    "folded_floats": 99781,
+    "edge_struct_mask_bytes": 333,
+    "unstruct_mask_bytes": 12320,
+    "edge_struct_comm_mb": 2.7796,
+    "actual_rec_sparse_pct": 25.16,
+    "onnx_file_mb": 0.3982,
+    "onnx_file_kb": 407.78,
+    "max_abs_diff_real": 1.9073486328125e-06,
+    "max_abs_diff_rand": 7.152557373046875e-07,
+    "c99_pc_verify": "Model=PAMAP2 | Arena=68.75 KB (70400 B) | Pred=0 (Expected=0) | MaxAbsDiff=3.815e-006",
+    "laptop_bench": {
+      "pytorch_cpu_4t": {
+        "round_means_ms": [
+          3.2183,
+          3.0635,
+          3.1992
+        ],
+        "mean_ms": 3.1603,
+        "std_ms": 0.0689,
+        "p50_ms": 3.0597,
+        "p95_ms": 3.8484
+      },
+      "onnxruntime_cpu_4t": {
+        "round_means_ms": [
+          0.3021,
+          0.2986,
+          0.3282
+        ],
+        "mean_ms": 0.3097,
+        "std_ms": 0.0132,
+        "p50_ms": 0.2951,
+        "p95_ms": 0.3892,
+        "ort_peak_rss_mb": 54.33
+      },
+      "ort_peak_rss_mb": 54.33
+    }
+  }
+}
